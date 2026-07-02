@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantra LMS Case Study | Buddhi Raj Gurung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: var(--text-main);">BUDDHI RAJ GURUNG</a></div>
+        <nav class="nav-links">
+            <a href="index.html#work">Work</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="your-cv-link.pdf" class="btn-primary" target="_blank">View CV</a>
+        </nav>
+    </header>
+
+    <main class="container page-case-study">
+        
+        <section class="cs-hero">
+            <span class="project-tag">Multi-Tenant SaaS Platform</span>
+            <h1>Mantra LMS: Engineering a Scalable Dynamic UI Personalization Framework</h1>
+            <p class="cs-lead">How I independently designed the component architecture and developed the frontend layouts for Nepal's flagship multi-tenant cloud Learning Management System, serving 40+ corporate organizations and 28,000+ active learners.</p>
+            
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <h4>My Dual Role</h4>
+                    <p>UX/UI Design & Frontend Engineering (Sole Designer)</p>
+                </div>
+                <div class="meta-item">
+                    <h4>Timeline</h4>
+                    <p>Jan 2024 – Dec 2024</p>
+                </div>
+                <div class="meta-item">
+                    <h4>Core Stack & Tools</h4>
+                    <p>Figma, HTML5, CSS3 (Grid & Flexbox), ES6 JavaScript, Git</p>
+                </div>
+                <div class="meta-item">
+                    <h4>Live Links</h4>
+                    <p><a href="https://mantralms.com/" target="_blank" class="link-text">Live Platform ↗</a></p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="cs-section">
+            <div class="cs-layout">
+                <div class="cs-content">
+                    <h2>The UX Challenge & Strategic Objective</h2>
+                    <p>Mantra LMS was built to solve a critical operational workflow issue for diverse educational bodies and training institutes. The business model required a highly flexible system architecture where non-technical organization administrators could fully "white-label" and customize their dedicated web view instantly.</p>
+                    <p><strong>The Core Problem:</strong> How do you design a robust, universal component structure in Figma and code it so that when a tenant (like a legal school or language center) injects custom branding guidelines, the interface layout remains beautifully structured, completely accessible, and intuitively consistent without breaking core system typography and padding constraints across desktop and mobile devices?</p>
+                </div>
+                <div class="cs-visual">
+                    <div class="visual-placeholder-box">
+                        <span class="placeholder-title">Multi-Tenant Architecture</span>
+                        <p class="placeholder-desc">Visual mapping of the centralized core layout splitting layout constraints into independent client views dynamically loaded via custom color tokens.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="cs-section">
+            <h2>Process & System Architecture: Thinking in Tokens</h2>
+            <p class="section-intro">To create a layout capable of adapting instantly, I skipped traditional page design models and instead developed a unified component-driven system system based on layout variables.</p>
+            
+            <div class="cs-layout reversed">
+                <div class="cs-content">
+                    <h3>1. The Administrative CMS Portal Flow</h3>
+                    <p>I mapped out an intuitive user journey within the core administration portal. Administrators can toggle specific accent schemes, upload domain links, and modify custom interface layers effortlessly without code, minimizing cognitive overload during onboarding paths.</p>
+                    
+                    <h3>2. Establishing Component Variants</h3>
+                    <p>Inside Figma, I built an organized toolkit for buttons, form entry slots, layout rows, and course display cards. Each feature contains strict responsive auto-layout logic, accounting for multi-device scalability early in the wireframing loops.</p>
+                </div>
+                <div class="cs-visual">
+                    <div class="visual-placeholder-box">
+                        <span class="placeholder-title">Figma Design System Toolkit</span>
+                        <p class="placeholder-desc">Structural map showcasing microcomponent variants (Default, Hover, Active states) organized alongside systematic typography scales and global variables.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="cs-section">
+            <div class="cs-layout">
+                <div class="cs-content">
+                    <h2>The Frontend Execution: Translating Pixels into Code</h2>
+                    <p>My greatest edge is that I don't just hand over static designs. I built the entire adaptive frontend foundation for the web app layout using clean, semantic code layers.</p>
+                    <p>Using <strong>CSS Custom Variables (Tokens)</strong> mapped directly onto structural global layouts, I ensured that changing the brand theme variable immediately recalculates colors across all nested containers, headers, buttons, and navigation blocks while preserving optimal text contrast rules (WCAG guidelines).</p>
+                    <p>I structured complex web app interfaces using a combination of **CSS Grid for core layout panels** and **Flexbox for microcomponent alignment**, guaranteeing fluid responsiveness down to small mobile views.</p>
+                </div>
+                <div class="cs-visual">
+                    <div class="code-snippet-box">
+<pre><code>/* Global Theme Variables */
+:root {
+  --primary-brand-color: #000000;
+  --secondary-brand-accent: #555555;
+  --component-border-radius: 4px;
+}
+
+/* Dynamic White-Label Button Structure */
+.btn-tenant-primary {
+  background-color: var(--primary-brand-color);
+  border-radius: var(--component-border-radius);
+  transition: opacity 0.2s ease-in-out;
+}
+.btn-tenant-primary:hover {
+  opacity: 0.9;
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="cs-section metrics-section">
+            <h2>Real-World Product Impact & Outcomes</h2>
+            <p class="section-intro">This platform shifted from a fresh software prototype to a live digital architecture adopted extensively by major institutions across Nepal.</p>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h3>40+</h3>
+                    <p>Corporate & Educational Organizations Successfully Onboarded</p>
+                </div>
+                <div class="metric-card">
+                    <h3>28,000+</h3>
+                    <p>Active Learners Supported Daily with Zero Layout Distortions</p>
+                </div>
+                <div class="metric-card">
+                    <h3>99.9%</h3>
+                    <p>System Layout Integrity Across Modern Mobile & Web Views</p>
+                </div>
+            </div>
+
+            <blockquote class="testimonial-blockquote">
+                <p>“Using Mantra LMS has significantly streamlined our training operations at Gyanpunj School of Leadership. From course delivery and progress tracking to live sessions, the platform handles it all with ease.”</p>
+                <cite>— Hari Prasad Dumre, Founder / Executive Chairman (Gyanpunj)</cite>
+            </blockquote>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Buddhi Raj Gurung. Built from scratch with clean code.</p>
+    </footer>
+
+</body>
+</html>
